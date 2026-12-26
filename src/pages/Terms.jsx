@@ -1,5 +1,5 @@
-import { sections } from "./TermsData";
-import "./Terms.css";
+import { sections } from "./termsData";
+import "./terms.css";
 
 const go = (id) => document.getElementById(id)?.scrollIntoView();
 
