@@ -1,4 +1,4 @@
-import "./trips.css";
+import "./Trips.css";
 
 // Sample plans: edit them to match your real trips.
 // To show a photo, add image: "/photos/goa.jpg" to a trip (file goes in public/photos).
