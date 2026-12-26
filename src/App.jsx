@@ -8,9 +8,11 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Community from "./pages/Community";
+import Trips from "./pages/Trips";
 import NotFound from "./pages/NotFound"; // adjust to your folder
 import Contact from "./pages/Contact";
 import Terms from "./pages/Terms";
+
 
 import "./App.css";
 
@@ -43,7 +45,7 @@ function AnimatedRoutes() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/community" element={<Community />} />
-          
+          <Route path="/trips" element={<Trips />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/NotFound" element={<NotFound />} />
