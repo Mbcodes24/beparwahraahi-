@@ -1,0 +1,148 @@
+
+.simple-page {
+  min-height: 70vh;
+  padding: 120px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f5f2ec;
+  color: #111111;
+}
+
+.page-eyebrow {
+  color: #f10b0b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.simple-page h1 {
+  max-width: 850px;
+  font-size: clamp(42px, 7vw, 80px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.simple-page h1 span {
+  color: #f10b0b;
+}
+
+.simple-page p {
+  max-width: 580px;
+  margin-top: 25px;
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.simple-page-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  padding: 15px 22px;
+  background: #f10b0b;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.simple-page-btn:hover {
+  background: #111111;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .simple-page {
+    padding: 90px 7%;
+  }
+}
+
+
+
+/* PAGE TRANSITIONS */
+
+.page-transition {
+  animation: pageEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+}
+ 
+
+
+
+
+/* GLOBAL TEXT REVEAL ANIMATION */
+
+.page-transition h1,
+.page-transition h2,
+.page-transition h3 {
+  animation: textReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.page-transition p {
+  animation: textReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0.12s;
+}
+
+.page-transition .contact-tag,
+.page-transition .about-tag,
+.page-transition .community-tag {
+  animation: textReveal 0.7s ease both;
+  animation-delay: 0.05s;
+}
+
+.page-transition a,
+.page-transition button {
+  animation: textReveal 0.9s ease both;
+  animation-delay: 0.2s;
+}
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition h1,
+  .page-transition h2,
+  .page-transition h3,
+  .page-transition p,
+  .page-transition a,
+  .page-transition button,
+  .page-transition .contact-tag,
+  .page-transition .about-tag,
+  .page-transition .community-tag {
+    animation: none;
+  }
+}

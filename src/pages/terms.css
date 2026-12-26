@@ -1,0 +1,43 @@
+.terms-page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 110px 22px 80px;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.terms-page h1 {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: clamp(30px, 6vw, 48px);
+  line-height: 1.1;
+}
+.terms-page h2 { margin: 0 0 16px; font-size: 20px; line-height: 1.35; }
+.terms-page section { padding-top: 40px; scroll-margin-top: 90px; }
+.terms-page nav {
+  margin-top: 30px;
+  padding: 22px;
+  background: #f7f6f4;
+  border-top: 3px solid #ed1717;
+}
+.terms-page nav ul { margin: 0; padding: 0; list-style: none; }
+.terms-page nav button {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.terms-page nav button:hover { color: #ed1717; text-decoration: underline; }
+.terms-table { overflow-x: auto; margin: 18px 0; }
+.terms-table table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.terms-table th,
+.terms-table td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+.terms-table th { background: #111; color: #fff; }

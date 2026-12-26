@@ -1,0 +1,163 @@
+.home-page {
+  --red: #f20d0d;
+  --ink: #111;
+  --cream: #f4f1eb;
+  --side: clamp(22px, 8vw, 160px);
+  background: var(--cream);
+  overflow-x: clip;
+}
+.home-page *, .home-page *::before, .home-page *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+/* Hero */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: max(560px, 86vh);
+  min-height: max(560px, 86svh);
+  color: #fff;
+  overflow: hidden;
+}
+.hero-background, .hero-overlay { position: absolute; inset: 0; }
+.hero-background { z-index: -2; }
+.hero-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: settle 2.4s cubic-bezier(.22, 1, .36, 1) both;
+}
+@keyframes settle { from { transform: scale(1.1); } to { transform: scale(1); } }
+.hero-overlay {
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.35) 55%, rgba(0,0,0,.15)),
+    linear-gradient(0deg, rgba(0,0,0,.65), transparent 40%);
+}
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 70px var(--side) 30px;
+}
+.hero-eyebrow, .brand-story-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 700;
+  letter-spacing: .22em;
+}
+.hero-eyebrow { font-size: clamp(11px, 1vw, 15px); }
+.hero-eyebrow span, .brand-story-label span {
+  flex: none;
+  width: 44px;
+  height: 2px;
+  background: var(--red);
+}
+.hero h1 {
+  margin: 18px 0 20px;
+  font-family: "Archivo Black", "Arial Black", sans-serif;
+  font-size: clamp(2.3rem, min(5vw, 8.5vh), 5.5rem);
+  line-height: .98;
+  letter-spacing: -.025em;
+}
+.hero h1 span { color: var(--red); }
+.hero h1 .hero-line { display: block; color: #fff; }
+.hero h1 .hero-place { display: inline-block; color: var(--red); }
+.hero-tagline { margin: 0 0 10px; font-size: clamp(1.1rem, 1.4vw, 1.4rem); font-weight: 700; }
+.hero-description {
+  max-width: 34em;
+  margin: 0;
+  font-size: clamp(.95rem, 1.05vw, 1.1rem);
+  line-height: 1.65;
+  color: rgba(255,255,255,.88);
+}
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 34px; margin-top: 26px; }
+.hero-actions a { color: #fff; font-size: 1.05rem; font-weight: 700; text-decoration: none; }
+.hero-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 16px 24px;
+  background: var(--red);
+  transition: background .25s, color .25s;
+}
+.hero-actions .hero-primary-btn:hover { background: #fff; color: var(--ink); }
+.hero-secondary-btn { padding: 10px 0; border-bottom: 2px solid rgba(255,255,255,.5); }
+.hero-secondary-btn:hover { border-color: var(--red); }
+.hero-bottom {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 0 clamp(22px, 5vw, 96px) 34px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .2em;
+}
+.hero-bottom span:last-child { text-align: right; }
+.hero-bottom a {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid rgba(255,255,255,.6);
+  border-radius: 50%;
+  color: #fff;
+  transition: background .25s;
+}
+.hero-bottom a:hover { background: var(--red); }
+
+/* Brand story */
+.brand-story {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) minmax(0, 2.4fr);
+  gap: 48px;
+  padding: clamp(56px, 6vw, 96px) var(--side);
+  color: var(--ink);
+}
+.brand-story-label { align-self: start; margin-top: 10px; font-size: 13px; }
+.brand-story-content h2 {
+  margin: 0 0 22px;
+  max-width: 18em;
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+}
+.brand-story-content h2 span { color: #85827e; }
+.brand-story-content p {
+  max-width: 40em;
+  margin: 0 0 24px;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #55524f;
+}
+.story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  color: var(--red);
+  font-size: 1rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.story-link:hover { border-color: var(--red); }
+
+.home-page a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+
+@media (max-width: 800px) {
+  .hero h1 { font-size: clamp(1.9rem, 8.5vw, 3.6rem); }
+  .brand-story { grid-template-columns: 1fr; }
+  .hero-bottom { display: flex; justify-content: center; }
+  .hero-bottom span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-background img { animation: none; }
+}
+

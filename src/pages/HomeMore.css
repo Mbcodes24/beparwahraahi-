@@ -1,0 +1,41 @@
+.moments, .steps { padding: clamp(56px, 8vw, 120px) clamp(22px, 8vw, 160px); }
+.moments { background: #111; color: #fff; }
+.steps { background: #f4f1eb; color: #111; }
+.moments h2, .steps h2 { margin: 0 0 40px; font-size: clamp(2rem, 4vw, 4rem); line-height: 1.1; }
+.moments-grid, .steps ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.moments figure { position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; }
+.moments img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.moments figure:hover img { transform: scale(1.05); }
+.moments figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 60px 22px 22px;
+  background: linear-gradient(transparent, rgba(0,0,0,.85));
+}
+.moments h3, .steps h3 { margin: 0 0 6px; font-size: 1.4rem; }
+.moments p, .steps p { margin: 0; line-height: 1.6; }
+.moments, .steps { padding-block: clamp(48px, 5vw, 72px); }
+.moments h2, .steps h2 { margin-bottom: 32px; font-size: clamp(1.8rem, 3vw, 2.8rem); text-align: center; }
+.moments h2 { color: #f20d0d; }
+.moments-grid { max-width: 1100px; margin: 0 auto; gap: 18px; }
+.moments figure { aspect-ratio: 4 / 3; border-radius: 12px; }
+.moments figcaption { padding: 40px 16px 16px; }
+.moments h3 { font-size: 1.15rem; }
+.moments p { font-size: .9rem; }
+
+.steps { background: #f4f1eb; color: #111; text-align: center; }
+.flight { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto 12px; overflow: visible; }
+.flight > path { fill: none; stroke: #f20d0d; stroke-width: 3; stroke-dasharray: 8 10; }
+.flight circle { fill: #f4f1eb; stroke: #f20d0d; stroke-width: 5; }
+.plane path { fill: #111; }
+.steps ol { max-width: 1100px; margin: 0 auto; padding: 0; list-style: none; }
+.steps li svg { color: #f20d0d; margin-bottom: 10px; }
+.steps li p { color: #55524f; }
+@media (prefers-reduced-motion: reduce) { .plane { display: none; } }
+.steps .steps-btn { display: inline-flex; align-items: center; gap: 12px; margin-top: 32px; padding: 14px 26px; border-radius: 6px; background: #f20d0d; color: #fff; font-weight: 700; text-decoration: none; }
+@media (max-width: 800px) {
+  .moments-grid, .steps ol { grid-template-columns: 1fr; }
+  .moments-grid { max-width: 460px; }
+  .moments figure { aspect-ratio: 16 / 10; }
+  .steps ol { gap: 28px; }
+}
