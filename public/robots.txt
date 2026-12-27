@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beparwahraahi.vercel.app/sitemap.xml
