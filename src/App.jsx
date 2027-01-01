@@ -52,7 +52,7 @@ function AnimatedRoutes() {
           <Route path="/terms" element={<Terms />} />
           <Route path="/NotFound" element={<NotFound />} />
            {/* NEW PAGE */}
-  <Route path="/raahi-wall" element={<RaahiWall />} />
+         <Route path="/raahi-wall" element={<RaahiWall />} />  
         </Routes>
       </motion.div>
     </AnimatePresence>
