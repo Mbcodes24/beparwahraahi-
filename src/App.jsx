@@ -9,7 +9,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Community from "./pages/Community";
 import Trips from "./pages/trips";
-import RaahiWall from "./pages/RaahiWall";
+import RaahiWall from "./pages/RaahiWall.jsx";
 import NotFound from "./pages/NotFound"; // adjust to your folder
 import Contact from "./pages/Contact";
 import Terms from "./pages/Terms";
