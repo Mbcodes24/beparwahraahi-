@@ -9,6 +9,7 @@ const navigation = [
   { name: "About Us", path: "/about" },
   { name: "Our Community", path: "/community" },
   { name: "Contact Us", path: "/contact" },
+  { name: "Raahi Wall", path: "/raahi-wall" },
 ];
 
 export default function Navbar() {

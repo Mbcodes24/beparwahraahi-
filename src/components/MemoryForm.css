@@ -1,0 +1,177 @@
+
+.memory-form-section {
+  width: 100%;
+  padding: 100px 24px;
+  background: #f7f3e9;
+  color: #29251f;
+}
+
+.memory-form-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 55px 50px;
+  background: #fffdf7;
+  border: 1px solid #e5dccb;
+  box-shadow: 8px 8px 0 #e8dfcf;
+  position: relative;
+}
+
+.memory-form-container::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px dashed #d9cbb7;
+  pointer-events: none;
+}
+
+.memory-form-label {
+  display: block;
+  color: #a94432;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.memory-form-container h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(36px, 6vw, 52px);
+  font-weight: 500;
+  text-align: center;
+  margin: 0 0 15px;
+}
+
+.memory-form-container h2 em {
+  color: #a94432;
+}
+
+.memory-form-container > p {
+  max-width: 480px;
+  margin: 0 auto 35px;
+  text-align: center;
+  color: #777064;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.memory-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+  z-index: 1;
+}
+
+.memory-form-container form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #51483d;
+}
+
+.memory-form-container input,
+.memory-form-container textarea {
+  width: 100%;
+  padding: 15px 16px;
+  border: 1px solid #ded4c3;
+  border-radius: 2px;
+  outline: none;
+  background: #faf8f1;
+  color: #29251f;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.memory-form-container input:focus,
+.memory-form-container textarea:focus {
+  border-color: #a94432;
+  box-shadow: 0 0 0 3px rgba(169, 68, 50, 0.08);
+}
+
+.memory-form-container textarea {
+  resize: vertical;
+  min-height: 130px;
+  line-height: 1.7;
+}
+
+.memory-form-container input[type="file"] {
+  padding: 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.memory-form-container input[type="file"]::file-selector-button {
+  border: none;
+  background: #a94432;
+  color: #fff;
+  padding: 9px 14px;
+  margin-right: 12px;
+  cursor: pointer;
+  font-size: 11px;
+  border-radius: 2px;
+}
+
+.memory-form-container form button {
+  width: 100%;
+  padding: 17px 20px;
+  margin-top: 8px;
+  border: 1px solid #a94432;
+  background: #a94432;
+  color: #fffdf7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.memory-form-container form button:hover:not(:disabled) {
+  background: #823426;
+  border-color: #823426;
+  transform: translateY(-2px);
+}
+
+.memory-form-container form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.memory-form-container form p[role="status"] {
+  margin: 0;
+  padding: 13px;
+  background: #f3eee2;
+  border-left: 3px solid #a94432;
+  color: #51483d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.memory-form-container form > p:not([role="status"]) {
+  margin: -12px 0 0;
+  color: #777064;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .memory-form-section {
+    padding: 65px 16px;
+  }
+
+  .memory-form-container {
+    padding: 40px 22px;
+  }
+
+  .memory-form-container h2 {
+    font-size: 36px;
+  }
+
+  .memory-form-container::before {
+    inset: 8px;
+  }
+}

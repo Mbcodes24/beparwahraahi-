@@ -9,6 +9,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Community from "./pages/Community";
 import Trips from "./pages/trips";
+import RaahiWall from "./pages/RaahiWall";
 import NotFound from "./pages/NotFound"; // adjust to your folder
 import Contact from "./pages/Contact";
 import Terms from "./pages/Terms";
@@ -46,9 +47,12 @@ function AnimatedRoutes() {
           <Route path="/about" element={<About />} />
           <Route path="/community" element={<Community />} />
           <Route path="/trips" element={<Trips />} />
+          
           <Route path="/contact" element={<Contact />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/NotFound" element={<NotFound />} />
+           {/* NEW PAGE */}
+  <Route path="/raahi-wall" element={<RaahiWall />} />
         </Routes>
       </motion.div>
     </AnimatePresence>
